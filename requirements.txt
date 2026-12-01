@@ -30,7 +30,7 @@ pytz==2026.6
 
 django-courseaffils==2.5.1
 
-lxml==6.1.0
+lxml==6.2.0
 idna==3.20  # requests
 charset-normalizer==3.5.0
 requests==2.34.0
